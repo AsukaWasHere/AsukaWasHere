@@ -14,7 +14,6 @@ Building machine learning systems and turning ideas into real-world applications
 
 * 🎓 CSE (Data Analytics) student at VIT-AP
 * 🤖 Focused on Machine Learning & Deep Learning
-* ⚙️ Interested in end-to-end systems (data → model → API → deployment)
 * 📊 Exploring time series, predictive systems, and anomaly detection
 
 ---
@@ -82,7 +81,6 @@ Building machine learning systems and turning ideas into real-world applications
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AsukaWasHere&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AsukaWasHere&theme=tokyonight&hide_border=true" height="150"/>
 </p>
 
