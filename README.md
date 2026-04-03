@@ -79,34 +79,6 @@ Building machine learning systems and turning ideas into real-world applications
 
 ---
 
-## 📂 Featured Projects
-
-### 🔧 Predictive Maintenance System
-
-Machine learning system to predict machine failures using industrial data.
-Deployed as a FastAPI API.
-
----
-
-### 💬 Sentiment Analysis (LSTM)
-
-LSTM-based NLP model built using PyTorch with full preprocessing pipeline.
-
----
-
-### 🖼️ Image Classification API
-
-ResNet-18 based image classification system deployed using FastAPI.
-
----
-
-### 🍱 MealMitra
-
-Full-stack food redistribution platform
-🏆 3rd place @ GDG TechSprint
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -116,19 +88,6 @@ Full-stack food redistribution platform
 
 ---
 
-## 🧩 How I Build Projects
-
-```text
-Idea → Data → Model → Evaluation → API → Deployment
-```
-
----
-
-## 🎯 Current Focus
-
-Improving practical ML skills by building real-world systems and deploying them end-to-end.
-
----
 
 ## 📫 Connect
 
